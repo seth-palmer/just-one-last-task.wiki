@@ -18,6 +18,7 @@ function factorio-zip-mod() {
     -x "*.git*" \
     -x "*.vscode*" \
     -x "*.gitignore" \
+    -x "*assets/*" \
   echo "Mod zipped to ~/Downloads/${mod_name}_${mod_version}.zip"
 }
 ```
