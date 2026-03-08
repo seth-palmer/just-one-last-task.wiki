@@ -4,8 +4,9 @@
 3. Remove debug `log()` calls
 4. Test on a new save and an existing save
 5. Zip the mod folder as `just-one-last-task_x.x.x.zip`
-6. Create a GitHub release with tag `vx.x.x`
-7. Upload zip to the Factorio mod portal
+6. Upload zip to the Factorio mod portal
+7. Push to main branch (this is last because Factorio can detect a mismatch in log version, and prevents having to redo a release).
+8. Create a GitHub release with tag `vx.x.x`
 
 For Linux if this below function is in .bashrc file run `factorio-zip-mod` in terminal
 ```bash
