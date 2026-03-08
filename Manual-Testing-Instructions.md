@@ -38,7 +38,11 @@
 - [ ] tasks should both be deleted
 
 ## Test on existing save with JOLT
-
+Load saves with older versions
+- v0.1.0
+- v0.1.1
+- v0.2.0
+- v0.3.0
 
 
 ## Test on existing save without JOLT
