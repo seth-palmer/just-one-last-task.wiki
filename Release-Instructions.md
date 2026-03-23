@@ -1,8 +1,12 @@
 ## Release Process
 1. Bump version in `info.json`
 2. Update `changelog.txt`[see changelog format](https://lua-api.factorio.com/latest/auxiliary/changelog-format.html)
-3. Remove debug `log()` calls
+3. Remove debug `log()` or `game.print()` calls
 4. Test on a new save and an load existing saves to make sure migrations work
+4.a Run automated tests
+```bash
+npx factorio-test run --factorio-path ~/Games/factorio/bin/x64/factorio --mod-name "just-one-last-task" --graphics --watch
+```
 5. Zip the mod folder as `just-one-last-task_x.x.x.zip`
 6. Upload zip to the Factorio mod portal
 7. Push to main branch (this is last because Factorio can detect a mismatch in log version, and prevents having to redo a release).
@@ -13,8 +17,11 @@ For Linux if this below function is in .bashrc file run `factorio-zip-mod` in te
 ```bash
 # Factorio Modding function
 mod_name="just-one-last-task"
-mod_version="0.1.1"
+
 function factorio-zip-mod() {
+  # get new version from user
+  read -p "Enter new version number (example 0.1.1): " mod_version
+
   cd ~/git-repos/
   zip -r ~/Downloads/${mod_name}_${mod_version}.zip $mod_name \
     -x "*.git*" \
@@ -22,6 +29,9 @@ function factorio-zip-mod() {
     -x "*.gitignore" \
     -x "*README.md*" \
     -x "*assets/*" \
+    -x "*factorio-test-data-dir/*" \
+    -x "*tests/*" \
+    -x "*.luarc.json*" \
     -x "*.code-workspace*"
   echo "Mod zipped to ~/Downloads/${mod_name}_${mod_version}.zip"
 }
