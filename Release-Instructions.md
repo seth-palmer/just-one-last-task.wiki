@@ -3,10 +3,11 @@
 2. Update `changelog.txt`[see changelog format](https://lua-api.factorio.com/latest/auxiliary/changelog-format.html)
 3. Remove debug `log()` or `game.print()` calls
 4. Test on a new save and an load existing saves to make sure migrations work
-4.a Run automated tests
+  1. Run automated tests
 ```bash
 npx factorio-test run --factorio-path ~/Games/factorio/bin/x64/factorio --mod-name "just-one-last-task" --graphics --watch
 ```
+  2. Run through manual multiplayer tests
 5. Zip the mod folder as `just-one-last-task_x.x.x.zip`
 6. Upload zip to the Factorio mod portal
 7. Push to main branch (this is last because Factorio can detect a mismatch in log version, and prevents having to redo a release).
