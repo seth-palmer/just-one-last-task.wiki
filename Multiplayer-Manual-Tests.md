@@ -39,6 +39,10 @@ Handle edge cases in automated single player tests.
 2. A edits the task "hi" to "hello" with description "there"
 3. the task title is updated and the description appears for both
 
+### Editing a task that has moved groups
+1. A presses the edit button for "hello"
+2. B presses the edit button and moves
+
 ### Marking a task complete
 1. A marks "hello" as complete
 2. For both the task disappears and is replaced by the message "No tasks for this group..."
