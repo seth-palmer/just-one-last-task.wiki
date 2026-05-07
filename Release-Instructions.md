@@ -3,7 +3,7 @@
 2. Update `changelog.txt`[see changelog format](https://lua-api.factorio.com/latest/auxiliary/changelog-format.html)
 3. Remove debug `log()` or `game.print()` calls
 4. Test on a new save and an load existing saves to make sure migrations work
-4. (a) Run automated tests
+4.a Run automated tests
 ```bash
 npx factorio-test run --factorio-path ~/Games/factorio/bin/x64/factorio --mod-name "just-one-last-task" --graphics --watch
 ```
