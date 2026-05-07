@@ -1,0 +1,1 @@
+Most important reference [tests documentation](https://github.com/GlassBricks/FactorioTest/wiki/Writing-Tests)
