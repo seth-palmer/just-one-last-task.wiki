@@ -89,6 +89,18 @@ Handle edge cases in automated single player tests.
 2. A presses delete
 3. The tasks are removed for both players
 
+### Add subtask for deleted task
+1. A Expands presses "+ subtask"
+2. B deletes that task
+3. A type "no crash" as the title and presses ENTER
+4. An error message "Error: Parent task was deleted" is displayed
+
+### Editing a deleted task
+1. A presses the edit button for a task
+2. B deletes that task
+3. A presses "Confirm"
+4. An error message appears
+
 ## Groups
 ### Setup
 1. A & B both open Factorio and pin the windows open.
