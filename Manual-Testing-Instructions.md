@@ -10,7 +10,7 @@
 2. In the New Task window Enter _"title"_ press TAB
 3. Enter _"desc"_ press TAB again then press ENTER
  - [ ] Only task title should be displayed
-4. Click the <img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/4f7dacfc-5e2b-431b-8ca1-cb592b4fbc2d" /> expand button to expand and view the description.
+4. Click the task to expand and view the description.
   - [ ] "desc" should now be visible
 5. Click the "+ Subtask" button
 6. In the New Subtask window Enter _"subtask"_ in the title field then press ENTER
@@ -43,6 +43,9 @@ Load saves with older versions
 - v0.1.1
 - v0.2.0
 - v0.3.0
+- v0.4.0
+- v0.5.0
+- v0.6.0
 
 
 ## Test on existing save without JOLT
