@@ -13,6 +13,7 @@ npx factorio-test run --factorio-path ~/Games/factorio/bin/x64/factorio --mod-na
 7. Push to main branch (this is last because Factorio can detect a mismatch in log version, and prevents having to redo a release).
 8. Create a GitHub release with tag `vx.x.x`
 9. Load save `v0.1.1` and save it in the new version as `vx.x.x`
+10. Update [Release Plans](https://mods.factorio.com/mod/just-one-last-task/discussion/69bec836e32d46670cc5da64) discussion topic.
 
 For Linux if this below function is in .bashrc file run `factorio-zip-mod` in terminal
 ```bash
