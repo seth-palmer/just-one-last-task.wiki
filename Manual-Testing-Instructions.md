@@ -49,4 +49,14 @@ Load saves with older versions
 
 
 ## Test on existing save without JOLT
+Load "Test_groups_added_to_existing_saves", groups should be added.
+
+Groups should be added for Gleba, Vulcanus, Fulgora, and Aquilo
+
+## Test group added when planet researched
+run 
+```
+/c game.player.force.technologies['planet-discovery-vulcanus'].researched = true
+```
+A group should be added with the title "Vulcanus" and the vulcanus icon
 
