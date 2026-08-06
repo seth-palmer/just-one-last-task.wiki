@@ -8,7 +8,7 @@
 npx factorio-test run --factorio-path ~/Games/factorio/bin/x64/factorio --mod-name "just-one-last-task" --graphics --watch
 ```
   2. Run through manual multiplayer tests
-5. Zip the mod folder as `just-one-last-task_x.x.x.zip`
+5. Zip the mod folder with command below `factorio-zip-mod` as `just-one-last-task_x.x.x.zip`
 6. Upload zip to the Factorio mod portal
 7. Push to main branch (this is last because Factorio can detect a mismatch in log version, and prevents having to redo a release).
 8. Create a GitHub release with tag `vx.x.x`
