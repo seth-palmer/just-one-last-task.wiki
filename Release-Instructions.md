@@ -1,3 +1,7 @@
+## Update Images
+https://flameshot.org/docs/advanced/commandline-options/
+Take a new thumbnail screenshot `flameshot gui --region 450x450+450+450`
+
 ## Release Process
 1. Bump version in `info.json`
 2. Update `changelog.txt`[see changelog format](https://lua-api.factorio.com/latest/auxiliary/changelog-format.html)
