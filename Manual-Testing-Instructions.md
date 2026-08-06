@@ -60,3 +60,9 @@ run
 ```
 A group should be added with the title "Vulcanus" and the vulcanus icon
 
+## Test removing Space Age
+1. Disable Space age in mods list.
+2. Load "Space_Age_Planets_Researched" (a save that has space age installed and groups with icons for planets).
+
+All group icons should be "?" icons except Nauvis.
+
